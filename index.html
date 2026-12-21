@@ -1,0 +1,1493 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Cursos e capacitações de Robson Dos Santos Oliveira: segurança, inteligência artificial, dados, programação, infraestrutura, gestão e negócios, com foto e validação oficial dos certificados quando disponíveis." />
+    <link rel="icon" href="data:," />
+    <title>Cursos e Capacitações</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #eef1f6;
+        --surface: #ffffff;
+        --surface-2: #f6f8fb;
+        --ink: #14213a;
+        --ink-2: #47546e;
+        --ink-3: #71809c;
+        --line: #d9e0ec;
+        --navy: #0d1b33;
+        --navy-2: #16294d;
+        --accent: #0b6fd6;
+        --accent-strong: #095aae;
+        --accent-soft: #e3effc;
+        --pink: #d81b60;
+        --chip-bg: #edf3fb;
+        --chip-ink: #24406b;
+        --shadow: 0 18px 44px rgba(13, 27, 51, 0.13);
+        --shadow-sm: 0 6px 20px rgba(13, 27, 51, 0.08);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1120;
+          --surface: #121e36;
+          --surface-2: #0f1930;
+          --ink: #eef2fa;
+          --ink-2: #b9c4da;
+          --ink-3: #8d9cb8;
+          --line: #26355a;
+          --navy: #0a1528;
+          --navy-2: #122242;
+          --accent: #4da3ec;
+          --accent-strong: #79baf2;
+          --accent-soft: #173158;
+          --pink: #f06292;
+          --chip-bg: #1a2c50;
+          --chip-ink: #c9dcf7;
+          --shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+          --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.32);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: var(--accent); }
+      a:focus-visible, button:focus-visible, input:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+      .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+      .sr-only {
+        position: absolute; width: 1px; height: 1px;
+        margin: -1px; padding: 0; overflow: hidden;
+        clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+      }
+
+      /* ---------- Cabeçalho ---------- */
+      header.hero {
+        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 72%, #1d3a6e 100%);
+        color: #f2f6fd;
+        padding: 52px 0 0;
+        position: relative;
+        overflow: hidden;
+      }
+      header.hero::after {
+        content: "";
+        position: absolute;
+        left: 0; right: 0; bottom: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #0b9fd8, #5b5bd6 55%, var(--pink));
+      }
+      .hero .eyebrow {
+        margin: 0 0 14px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #9fc6f2;
+      }
+      .hero h1 {
+        margin: 0;
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: clamp(2rem, 5.4vw, 3.1rem);
+        font-weight: 800;
+        line-height: 1.08;
+        letter-spacing: -0.015em;
+      }
+      .hero .bio {
+        margin: 18px 0 0;
+        max-width: 46rem;
+        color: #b9cbe6;
+        font-size: 1rem;
+        font-weight: 400;
+      }
+      .hero-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 40px;
+        margin: 30px 0 0;
+        padding: 22px 0 0;
+        border-top: 1px solid rgba(159, 198, 242, 0.28);
+        list-style: none;
+      }
+      .hero-stats li { display: flex; flex-direction: column; }
+      .hero-stats .num {
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: 1.7rem;
+        font-weight: 800;
+        line-height: 1.1;
+        color: #ffffff;
+      }
+      .hero-stats .label { font-size: 0.86rem; color: #9fc6f2; font-weight: 600; }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 26px 0 42px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        min-height: 44px;
+        padding: 10px 20px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        text-decoration: none;
+        border: 1px solid transparent;
+        cursor: pointer;
+        font-family: inherit;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+      }
+      .btn svg { width: 18px; height: 18px; flex: none; }
+      .btn-light { background: #ffffff; color: #0d1b33; }
+      .btn-light:hover { background: #dbe9fb; }
+      .btn-ghost { background: transparent; color: #eaf2fd; border-color: rgba(190, 214, 245, 0.55); }
+      .btn-ghost:hover { border-color: #ffffff; background: rgba(255, 255, 255, 0.08); }
+      .btn-primary { background: var(--accent); color: #ffffff; }
+      .btn-primary:hover { background: var(--accent-strong); }
+      @media (prefers-color-scheme: dark) {
+        .btn-primary { color: #081226; }
+      }
+
+      /* ---------- Conteúdo ---------- */
+      main { padding: 44px 0 8px; }
+      .section-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px 24px;
+        margin-bottom: 22px;
+      }
+      .section-head h2 {
+        margin: 0;
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: clamp(1.45rem, 3.4vw, 1.9rem);
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+      .section-head p { margin: 0; color: var(--ink-2); font-size: 0.96rem; max-width: 36rem; }
+
+      /* Busca e filtros */
+      .toolbar {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-sm);
+        padding: 20px 22px;
+        margin-bottom: 40px;
+      }
+      .search-box { position: relative; }
+      .search-box svg {
+        position: absolute;
+        left: 16px; top: 50%;
+        transform: translateY(-50%);
+        width: 19px; height: 19px;
+        color: var(--ink-3);
+        pointer-events: none;
+      }
+      .search-box input {
+        width: 100%;
+        min-height: 50px;
+        padding: 12px 16px 12px 46px;
+        border: 1.5px solid var(--line);
+        border-radius: 999px;
+        background: var(--surface-2);
+        color: var(--ink);
+        font-family: inherit;
+        font-size: 1rem;
+      }
+      .search-box input::placeholder { color: var(--ink-3); }
+      .search-box input:focus { border-color: var(--accent); background: var(--surface); }
+      .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-top: 16px;
+      }
+      .filter-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 42px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        border: 1.5px solid var(--line);
+        background: var(--surface);
+        color: var(--ink-2);
+        font-family: inherit;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      }
+      .filter-btn .count {
+        font-size: 0.78rem;
+        font-weight: 700;
+        background: var(--chip-bg);
+        color: var(--chip-ink);
+        border-radius: 999px;
+        padding: 1px 8px;
+      }
+      .filter-btn:hover { border-color: var(--accent); color: var(--ink); }
+      .filter-btn[aria-pressed="true"] {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+      .filter-btn[aria-pressed="true"] .count { background: rgba(255, 255, 255, 0.22); color: #ffffff; }
+      @media (prefers-color-scheme: dark) {
+        .filter-btn[aria-pressed="true"] { color: #081226; }
+        .filter-btn[aria-pressed="true"] .count { background: rgba(8, 18, 38, 0.18); color: #081226; }
+      }
+      .results-line { margin: 14px 2px 0; font-size: 0.88rem; color: var(--ink-3); font-weight: 600; }
+
+      /* Seções por área */
+      .area { margin-bottom: 52px; }
+      .area[hidden] { display: none; }
+      .area-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 6px 18px;
+        margin-bottom: 20px;
+        padding-bottom: 14px;
+        border-bottom: 2px solid var(--line);
+      }
+      .area-head h3 {
+        margin: 0;
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: clamp(1.2rem, 2.8vw, 1.45rem);
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .area-head h3::before {
+        content: "";
+        width: 26px; height: 4px;
+        border-radius: 2px;
+        background: linear-gradient(90deg, #0b9fd8, var(--pink));
+        flex: none;
+      }
+      .area-head p { margin: 0; color: var(--ink-2); font-size: 0.93rem; }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 26px;
+        align-items: start;
+      }
+      @media (max-width: 820px) {
+        .grid { grid-template-columns: minmax(0, 1fr); }
+        .wrap { width: calc(100% - 32px); }
+        header.hero { padding-top: 40px; }
+        main { padding-top: 34px; }
+        .toolbar { padding: 18px; }
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-sm);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      .card[hidden] { display: none; }
+      .card figure { margin: 0; }
+      .cert-photo {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 0;
+        background: var(--surface-2);
+        cursor: zoom-in;
+        line-height: 0;
+      }
+      .cert-photo img {
+        width: 100%;
+        height: auto;
+        display: block;
+        aspect-ratio: 4 / 3;
+        object-fit: contain;
+        background: #f6f8fb;
+      }
+      .cert-photo .zoom-hint {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        padding: 9px 12px;
+        font-family: inherit;
+        font-size: 0.82rem;
+        font-weight: 600;
+        line-height: 1.3;
+        color: var(--ink-3);
+        background: var(--surface-2);
+        border-top: 1px solid var(--line);
+      }
+      .cert-photo .zoom-hint svg { width: 15px; height: 15px; flex: none; }
+
+      /* Espaço reservado para a foto do certificado */
+      .cert-slot {
+        position: relative;
+        aspect-ratio: 16 / 7;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 20px 24px;
+        color: #f2f6fd;
+        background:
+          radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.16) 0 90px, transparent 91px),
+          linear-gradient(135deg, var(--slot-a, #16294d), var(--slot-b, #1d3a6e));
+      }
+      .cert-slot::after {
+        content: attr(data-initials);
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-54%);
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: 5.2rem;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        color: rgba(255, 255, 255, 0.14);
+        line-height: 1;
+        pointer-events: none;
+      }
+      .cert-slot .slot-note {
+        position: absolute;
+        top: 16px; left: 24px;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgba(226, 238, 252, 0.85);
+      }
+      .cert-slot .slot-note svg { width: 15px; height: 15px; flex: none; }
+      .cert-slot .slot-inst {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: clamp(1.35rem, 3.4vw, 1.7rem);
+        font-weight: 800;
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+        max-width: 78%;
+      }
+      .cert-slot .slot-area {
+        position: relative;
+        z-index: 1;
+        margin: 6px 0 0;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: rgba(210, 228, 250, 0.92);
+      }
+      .slot-fortinet { --slot-a: #3d1420; --slot-b: #7a1f2b; }
+      .slot-udemy { --slot-a: #241243; --slot-b: #4b2a85; }
+      .slot-bradesco { --slot-a: #33101f; --slot-b: #8c1d40; }
+      .slot-alura { --slot-a: #0a2a4d; --slot-b: #0f5aa8; }
+      .slot-fam { --slot-a: #123528; --slot-b: #1e6b4a; }
+      .slot-starbyte { --slot-a: #2e2108; --slot-b: #7a5410; }
+      .slot-sebrae { --slot-a: #0b2e57; --slot-b: #1463b8; }
+      .slot-ca { --slot-a: #2b1230; --slot-b: #6d2a7a; }
+
+      .card-body {
+        padding: 24px 26px 26px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .issuer {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 10px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      .issuer::before {
+        content: "";
+        width: 22px; height: 3px;
+        border-radius: 2px;
+        background: linear-gradient(90deg, #0b9fd8, var(--pink));
+      }
+      .card h4 {
+        margin: 0;
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: 1.28rem;
+        font-weight: 700;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+      }
+      .caption { margin: 14px 0 0; color: var(--ink-2); }
+      .topics {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 18px 0 0;
+        padding: 0;
+      }
+      .topics li {
+        background: var(--chip-bg);
+        color: var(--chip-ink);
+        font-size: 0.83rem;
+        font-weight: 600;
+        padding: 5px 12px;
+        border-radius: 999px;
+      }
+      .meta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin: 22px 0 0;
+        padding: 18px 0 0;
+        border-top: 1px solid var(--line);
+      }
+      .meta dt {
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+        margin-bottom: 3px;
+      }
+      .meta dd { margin: 0; font-weight: 600; font-size: 0.96rem; }
+      .meta dd code {
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 0.92rem;
+        letter-spacing: 0.04em;
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 480px) {
+        .card-body { padding: 20px 20px 22px; }
+        .cert-slot { padding: 18px 20px; }
+        .cert-slot .slot-note { left: 20px; }
+        .cert-slot::after { font-size: 4rem; }
+      }
+      .card-actions { margin-top: auto; padding-top: 24px; }
+      .card-actions .btn { width: 100%; justify-content: center; min-height: 48px; }
+      .card-actions .note {
+        margin: 10px 0 0;
+        text-align: center;
+        font-size: 0.83rem;
+        color: var(--ink-3);
+      }
+
+      .empty-state {
+        display: none;
+        text-align: center;
+        padding: 56px 24px;
+        background: var(--surface);
+        border: 1.5px dashed var(--line);
+        border-radius: var(--radius);
+        margin-bottom: 52px;
+      }
+      .empty-state.show { display: block; }
+      .empty-state h3 {
+        margin: 0 0 8px;
+        font-family: "Archivo", "Public Sans", sans-serif;
+        font-size: 1.25rem;
+        font-weight: 800;
+      }
+      .empty-state p { margin: 0 auto 20px; color: var(--ink-2); max-width: 26rem; }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        margin-top: 48px;
+        border-top: 1px solid var(--line);
+        padding: 28px 0 40px;
+        color: var(--ink-3);
+        font-size: 0.9rem;
+      }
+      footer .foot {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px 28px;
+      }
+      footer p { margin: 0; }
+      footer .back-to-top { flex: none; }
+
+      /* ---------- Ampliação do certificado ---------- */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: rgba(6, 12, 24, 0.88);
+      }
+      .lightbox.open { display: flex; }
+      .lightbox figure { margin: 0; max-width: min(1100px, 100%); }
+      .lightbox img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: calc(100dvh - 130px);
+        object-fit: contain;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+      }
+      .lightbox figcaption {
+        margin-top: 14px;
+        text-align: center;
+        color: #cfddf2;
+        font-size: 0.92rem;
+      }
+      .lightbox figcaption a { color: #9fc6f2; font-weight: 600; }
+      .lightbox .close {
+        position: absolute;
+        top: calc(14px + env(safe-area-inset-top, 0px));
+        right: 16px;
+        width: 44px; height: 44px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        background: rgba(10, 20, 40, 0.7);
+        color: #ffffff;
+        font-size: 1.25rem;
+        line-height: 1;
+        cursor: pointer;
+        display: grid;
+        place-items: center;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn, .filter-btn { transition: none; }
+      }
+      @media print {
+        .toolbar, .hero-actions, .lightbox, .cert-photo .zoom-hint, footer .back-to-top { display: none !important; }
+        body { background: #ffffff; }
+        .card { box-shadow: none; break-inside: avoid; }
+        .area { break-inside: avoid-page; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero" id="topo">
+      <div class="wrap">
+        <h1>Cursos e Capacitações</h1>
+        <p class="bio">
+          Cursos e capacitações em segurança e cloud, inteligência artificial, dados e
+          programação, infraestrutura e suporte, gestão e negócios. Cada formação traz
+          título, instituição, ano, um resumo do que foi aprendido e, quando
+          disponível, a foto do certificado com o link oficial de validação.
+          Atualizada conforme novas formações forem concluídas.
+        </p>
+        <ul class="hero-stats" aria-label="Resumo da página">
+          <li><span class="num">17</span><span class="label">cursos e capacitações</span></li>
+          <li><span class="num">9</span><span class="label">instituições</span></li>
+          <li><span class="num">5</span><span class="label">áreas de formação</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="https://www.linkedin.com/in/oliveirarob/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/alfarobz" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="section-head">
+        <h2>Todos os cursos e capacitações</h2>
+        <p>Organizados por área. Use a busca ou os filtros para encontrar uma formação específica, por nome, instituição ou tema.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <label class="sr-only" for="search">Buscar curso, instituição ou tema</label>
+          <input type="search" id="search" placeholder="Buscar por curso, instituição ou tema, por exemplo: Python, Fortinet, Power BI" autocomplete="off" />
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar por área">
+          <button type="button" class="filter-btn" data-filter="todas" aria-pressed="true">Todas as áreas <span class="count">17</span></button>
+          <button type="button" class="filter-btn" data-filter="seguranca-cloud" aria-pressed="false">Segurança e Cloud <span class="count">1</span></button>
+          <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">Inteligência Artificial <span class="count">4</span></button>
+          <button type="button" class="filter-btn" data-filter="dados-programacao" aria-pressed="false">Dados e Programação <span class="count">7</span></button>
+          <button type="button" class="filter-btn" data-filter="infra-suporte" aria-pressed="false">Infraestrutura e Suporte <span class="count">2</span></button>
+          <button type="button" class="filter-btn" data-filter="gestao-negocios" aria-pressed="false">Gestão e Negócios <span class="count">3</span></button>
+        </div>
+        <p class="results-line" id="results-line" aria-live="polite">Mostrando os 17 cursos e capacitações.</p>
+      </div>
+
+      <!-- ============ Segurança e Cloud ============ -->
+      <section class="area" data-area="seguranca-cloud" aria-labelledby="area-seguranca">
+        <div class="area-head">
+          <h3 id="area-seguranca">Segurança e Cloud</h3>
+          <p>Proteção de redes, ameaças digitais e segurança da informação no ambiente corporativo.</p>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="seguranca-cloud">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Introduction to the Threat Landscape 3.0, Fortinet Training Institute, 26 de janeiro de 2026." aria-label="Ampliar a foto do certificado Introduction to the Threat Landscape 3.0">
+                <img
+                  src="fotos/certificado-01.jpg"
+                  width="1754"
+                  height="1276"
+                  loading="lazy"
+                  alt="Certificado de Introduction to the Threat Landscape 3.0, Fortinet Training Institute, em nome de Robson Dos Santos Oliveira, concluído em 26 de janeiro de 2026."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fortinet Training Institute</p>
+              <h4>Introduction to the Threat Landscape 3.0</h4>
+              <p class="caption">
+                Fundamentos da segurança cibernética aplicados ao ambiente corporativo:
+                conceitos de proteção de redes, principais ameaças digitais e boas práticas
+                de segurança da informação para reduzir riscos no dia a dia de TI.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Proteção de redes</li>
+                <li>Ameaças digitais</li>
+                <li>Segurança da informação</li>
+                <li>Boas práticas</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fortinet Training Institute</dd></div>
+                <div><dt>Conclusão</dt><dd><time datetime="2026-01-26">26 de janeiro de 2026</time></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Inteligência Artificial ============ -->
+      <section class="area" data-area="ia" aria-labelledby="area-ia">
+        <div class="area-head">
+          <h3 id="area-ia">Inteligência Artificial</h3>
+          <p>Fundamentos de IA, modelos de linguagem, projetos práticos e tendências da área.</p>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="ia">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Fundamentos da IA Moderna, DIO, 21 de dezembro de 2026." data-link="https://hermes.dio.me/certificates/FPL8ROVG.pdf" data-link-label="Abrir o certificado oficial em PDF" aria-label="Ampliar a foto do certificado Fundamentos da IA Moderna">
+                <img
+                  src="fotos/certificado-02.jpg"
+                  width="2334"
+                  height="1653"
+                  alt="Certificado da DIO em nome de Robson Dos Santos Oliveira pela conclusão do curso Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes, em 21 de dezembro de 2026, com carga horária de 2 horas e código de validação FPL8ROVG."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">DIO</p>
+              <h4>Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes</h4>
+              <p class="caption">
+                Base conceitual da inteligência artificial moderna: como funcionam o machine
+                learning, os modelos de linguagem (LLMs), a IA generativa, as redes neurais,
+                os transformers e os agentes de IA. É o fundamento para aplicar IA no dia a dia
+                de suporte, infraestrutura e cibersegurança, entendendo o que a tecnologia faz,
+                onde ela ajuda e quais cuidados ela exige.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Machine Learning</li>
+                <li>LLMs</li>
+                <li>IA Generativa</li>
+                <li>Redes Neurais</li>
+                <li>Transformers</li>
+                <li>Agentes de IA</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>DIO</dd></div>
+                <div><dt>Conclusão</dt><dd><time datetime="2026-12-21">21 de dezembro de 2026</time></dd></div>
+                <div><dt>Carga horária</dt><dd>2 horas</dd></div>
+                <div><dt>Código de validação</dt><dd><code>FPL8ROVG</code></dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://hermes.dio.me/certificates/FPL8ROVG.pdf" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="m9 11.6 2.1 2.1L15.4 9.4"/></svg>
+                  Ver certificado oficial
+                </a>
+                <p class="note">Documento oficial emitido pela DIO, em PDF.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ia">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Inteligência artificial e o novo contexto da cultura digital, Fundação Bradesco, 2025." aria-label="Ampliar a foto do certificado Inteligência artificial e o novo contexto da cultura digital">
+                <img
+                  src="fotos/certificado-03.jpg"
+                  width="1650"
+                  height="1275"
+                  loading="lazy"
+                  alt="Certificado de Inteligência artificial e o novo contexto da cultura digital, Fundação Bradesco, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 20 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fundação Bradesco</p>
+              <h4>Inteligência artificial e o novo contexto da cultura digital</h4>
+              <p class="caption">
+                Fundamentos da inteligência artificial e seu papel na inovação digital, com
+                reflexão sobre os impactos sociais, culturais e profissionais que a tecnologia
+                traz para o trabalho e para a sociedade.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Fundamentos de IA</li>
+                <li>Inovação digital</li>
+                <li>Cultura digital</li>
+                <li>Impactos profissionais</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fundação Bradesco</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>20 horas</dd></div>
+                <div><dt>Código de autenticidade</dt><dd><code>04AB7BD4-D40C-4A8B-A7D9-615FC9D77ECF</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="ia">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Imersão DEV com Google Gemini, Alura, 2024." aria-label="Ampliar a foto do certificado Imersão DEV com Google Gemini">
+                <img
+                  src="fotos/certificado-04.jpg"
+                  width="1240"
+                  height="1753"
+                  loading="lazy"
+                  alt="Certificado de Imersão DEV com Google Gemini, Alura, em nome de Robson Dos Santos Oliveira, concluído em 2024, com carga horária de 4 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Alura</p>
+              <h4>Imersão DEV com Google Gemini</h4>
+              <p class="caption">
+                Projetos práticos de desenvolvimento com inteligência artificial usando o
+                Google Gemini, incluindo a criação de chatbots e assistentes automatizados.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Google Gemini</li>
+                <li>Chatbots</li>
+                <li>Assistentes automatizados</li>
+                <li>Projetos práticos</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Alura</dd></div>
+                <div><dt>Ano</dt><dd>2024</dd></div>
+                <div><dt>Carga horária</dt><dd>4 horas</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="ia">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Palestra Atualiza FMU FIAM-FAAM: Inteligência Artificial." aria-label="Ampliar a foto do certificado Palestra Atualiza FMU FIAM-FAAM: Inteligência Artificial">
+                <img
+                  src="fotos/certificado-05.jpg"
+                  width="1754"
+                  height="1241"
+                  loading="lazy"
+                  alt="Certificado de Palestra Atualiza FMU FIAM-FAAM: Inteligência Artificial, FIAM-FAAM, em nome de Robson Dos Santos Oliveira, com carga horária de 1 hora."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">FIAM-FAAM</p>
+              <h4>Palestra Atualiza FMU FIAM-FAAM: Inteligência Artificial</h4>
+              <p class="caption">
+                Palestra sobre inteligência artificial, suas aplicações práticas e as
+                tendências emergentes que estão moldando o mercado de tecnologia.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Inteligência Artificial</li>
+                <li>Aplicações práticas</li>
+                <li>Tendências emergentes</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>FIAM-FAAM</dd></div>
+                <div><dt>Carga horária</dt><dd>1 hora</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Dados e Programação ============ -->
+      <section class="area" data-area="dados-programacao" aria-labelledby="area-dados">
+        <div class="area-head">
+          <h3 id="area-dados">Dados e Programação</h3>
+          <p>Python, orientação a objetos, bancos de dados, Power BI e qualidade de software.</p>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Principais Estruturas de Dados do Python, Udemy, 2024."
+                data-link="https://ude.my/UC-4baeec25-40ad-4cfb-96e2-fc3bd50d5c75" data-link-label="Abrir o certificado na Udemy" aria-label="Ampliar a foto do certificado Principais Estruturas de Dados do Python">
+                <img
+                  src="fotos/certificado-06.jpg"
+                  width="1755"
+                  height="1240"
+                  loading="lazy"
+                  alt="Certificado de Principais Estruturas de Dados do Python, Udemy, em nome de Robson Dos Santos Oliveira, concluído em 2024, com carga horária de 10 horas e instrutora Rita Cassiano."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Udemy</p>
+              <h4>Principais Estruturas de Dados do Python</h4>
+              <p class="caption">
+                Estruturas de dados essenciais do Python e seu uso prático: listas, tuplas,
+                dicionários, conjuntos e strings, com manipulação de dados e loops para
+                automatizar tarefas e organizar informações.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Listas e tuplas</li>
+                <li>Dicionários</li>
+                <li>Conjuntos</li>
+                <li>Strings</li>
+                <li>Loops</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Udemy</dd></div>
+                <div><dt>Ano</dt><dd>2024</dd></div>
+                <div><dt>Carga horária</dt><dd>10 horas</dd></div>
+                <div><dt>Instrutora</dt><dd>Rita Cassiano</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://ude.my/UC-4baeec25-40ad-4cfb-96e2-fc3bd50d5c75" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="m9 11.6 2.1 2.1L15.4 9.4"/></svg>
+                  Ver certificado na Udemy
+                </a>
+                <p class="note">Certificado oficial na Udemy: ude.my/UC-4baeec25-40ad-4cfb-96e2-fc3bd50d5c75</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Linguagem de programação Python Básico, Fundação Bradesco, 2025." aria-label="Ampliar a foto do certificado Linguagem de programação Python Básico">
+                <img
+                  src="fotos/certificado-07.jpg"
+                  width="1650"
+                  height="1275"
+                  loading="lazy"
+                  alt="Certificado de Linguagem de programação Python Básico, Fundação Bradesco, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 18 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fundação Bradesco</p>
+              <h4>Linguagem de programação Python Básico</h4>
+              <p class="caption">
+                Base da programação em Python: lógica, tipos de dados, variáveis, estruturas
+                condicionais e de repetição e funções, formando o alicerce para scripts,
+                automações e estudos mais avançados.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Lógica de programação</li>
+                <li>Tipos de dados</li>
+                <li>Variáveis</li>
+                <li>Condicionais</li>
+                <li>Funções</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fundação Bradesco</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>18 horas</dd></div>
+                <div><dt>Código de autenticidade</dt><dd><code>ABAF6DF2-1403-4A51-A170-3AAA191D9024</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Introdução à programação orientada a objetos (POO), Fundação Bradesco, 2025." aria-label="Ampliar a foto do certificado Introdução à programação orientada a objetos (POO)">
+                <img
+                  src="fotos/certificado-08.jpg"
+                  width="1650"
+                  height="1275"
+                  loading="lazy"
+                  alt="Certificado de Introdução à programação orientada a objetos (POO), Fundação Bradesco, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 5 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fundação Bradesco</p>
+              <h4>Introdução à programação orientada a objetos (POO)</h4>
+              <p class="caption">
+                Conceitos centrais da programação orientada a objetos: classes, objetos,
+                atributos e métodos, além de encapsulamento, herança e polimorfismo para
+                organizar o código de forma reutilizável.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Classes e objetos</li>
+                <li>Atributos e métodos</li>
+                <li>Encapsulamento</li>
+                <li>Herança</li>
+                <li>Polimorfismo</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fundação Bradesco</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>5 horas</dd></div>
+                <div><dt>Código de autenticidade</dt><dd><code>D4AADAA3-2CE5-4D6D-BD24-81E7D7286115</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Modelagem de dados, Fundação Bradesco, 2025." aria-label="Ampliar a foto do certificado Modelagem de dados">
+                <img
+                  src="fotos/certificado-09.jpg"
+                  width="1650"
+                  height="1275"
+                  loading="lazy"
+                  alt="Certificado de Modelagem de dados, Fundação Bradesco, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 8 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fundação Bradesco</p>
+              <h4>Modelagem de dados</h4>
+              <p class="caption">
+                Como estruturar bancos de dados antes da implementação, passando pelos
+                modelos conceitual, lógico e físico, com entidades, atributos e
+                relacionamentos bem definidos.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Modelo conceitual</li>
+                <li>Modelo lógico</li>
+                <li>Modelo físico</li>
+                <li>Entidades e relacionamentos</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fundação Bradesco</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>8 horas</dd></div>
+                <div><dt>Código de autenticidade</dt><dd><code>D363A04D-4766-4364-83D9-0F4D20B22A9C</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Administrando Banco de Dados, Fundação Bradesco, 2025." aria-label="Ampliar a foto do certificado Administrando Banco de Dados">
+                <img
+                  src="fotos/certificado-10.jpg"
+                  width="1650"
+                  height="1275"
+                  loading="lazy"
+                  alt="Certificado de Administrando Banco de Dados, Fundação Bradesco, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 15 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fundação Bradesco</p>
+              <h4>Administrando Banco de Dados</h4>
+              <p class="caption">
+                Conceitos e rotinas de administração de bancos de dados, com foco em
+                organização, segurança da informação e boas práticas para manter os dados
+                íntegros e acessíveis.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Banco de dados</li>
+                <li>Administração</li>
+                <li>Segurança da informação</li>
+                <li>Boas práticas</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fundação Bradesco</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>15 horas</dd></div>
+                <div><dt>Código de autenticidade</dt><dd><code>848AD998-C803-429F-8F68-0F5648F27012</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Análise de dados no Power BI, Fundação Bradesco, 2025." aria-label="Ampliar a foto do certificado Análise de dados no Power BI">
+                <img
+                  src="fotos/certificado-11.jpg"
+                  width="1650"
+                  height="1275"
+                  loading="lazy"
+                  alt="Certificado de Análise de dados no Power BI, Fundação Bradesco, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 4 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Fundação Bradesco</p>
+              <h4>Análise de dados no Power BI</h4>
+              <p class="caption">
+                Análise e visualização de dados no Power BI, com construção de dashboards
+                que transformam dados brutos em informação clara para a tomada de decisão.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Power BI</li>
+                <li>Análise de dados</li>
+                <li>Visualização</li>
+                <li>Dashboards</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Fundação Bradesco</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>4 horas</dd></div>
+                <div><dt>Código de autenticidade</dt><dd><code>6D6AA4A8-1660-4E77-B421-721ABF8356FE</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="dados-programacao">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Qualidade de Software, Academia da Moda C&amp;A, 2025." aria-label="Ampliar a foto do certificado Qualidade de Software">
+                <img
+                  src="fotos/certificado-12.jpg"
+                  width="1754"
+                  height="1241"
+                  loading="lazy"
+                  alt="Certificado de Qualidade de Software, Academia da Moda C&amp;A, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 1h46 e aproveitamento de 95%."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Academia da Moda C&amp;A</p>
+              <h4>Qualidade de Software</h4>
+              <p class="caption">
+                Fundamentos da qualidade de software: testes, garantia da qualidade,
+                prevenção de defeitos e documentação para entregas mais confiáveis.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Testes de software</li>
+                <li>Garantia da qualidade</li>
+                <li>Prevenção de defeitos</li>
+                <li>Documentação</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Academia da Moda C&amp;A</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>1h46</dd></div>
+                <div><dt>Aproveitamento</dt><dd>95%</dd></div>
+                <div><dt>Código de verificação</dt><dd><code>T22M-7QOL-WY01-N5IN</code></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Infraestrutura e Suporte ============ -->
+      <section class="area" data-area="infra-suporte" aria-labelledby="area-infra">
+        <div class="area-head">
+          <h3 id="area-infra">Infraestrutura e Suporte</h3>
+          <p>Informática, pacote Office e processos tecnológicos que sustentam a operação de TI.</p>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="infra-suporte">
+            <div class="cert-slot slot-starbyte" data-initials="SB" aria-hidden="true">
+              <p class="slot-inst">Star Byte</p>
+              <p class="slot-area">Infraestrutura e Suporte</p>
+            </div>
+            <div class="card-body">
+              <p class="issuer">Star Byte</p>
+              <h4>Informática Pacote Office</h4>
+              <p class="caption">
+                Formação em informática e pacote Office: Word, PowerPoint, Excel e Access,
+                além de navegação na internet e introdução ao HTML.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Word</li>
+                <li>PowerPoint</li>
+                <li>Excel</li>
+                <li>Access</li>
+                <li>HTML</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Star Byte</dd></div>
+                <div><dt>Área</dt><dd>Infraestrutura e Suporte</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="infra-suporte">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Tech Process, Academia da Moda C&amp;A, 2025." aria-label="Ampliar a foto do certificado Tech Process">
+                <img
+                  src="fotos/certificado-13.jpg"
+                  width="1754"
+                  height="1241"
+                  loading="lazy"
+                  alt="Certificado de Tech Process, Academia da Moda C&amp;A, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 1h05 e aproveitamento de 87,5%."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Academia da Moda C&amp;A</p>
+              <h4>Tech Process</h4>
+              <p class="caption">
+                Processos tecnológicos e sua gestão: mapeamento, padronização, governança
+                de TI e alinhamento entre a tecnologia e os objetivos do negócio.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Processos tecnológicos</li>
+                <li>Mapeamento</li>
+                <li>Padronização</li>
+                <li>Governança de TI</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Academia da Moda C&amp;A</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>1h05</dd></div>
+                <div><dt>Aproveitamento</dt><dd>87,5%</dd></div>
+                <div><dt>Código de verificação</dt><dd><code>86TU-JZ7E-EVAL-S0B0</code></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Gestão e Negócios ============ -->
+      <section class="area" data-area="gestao-negocios" aria-labelledby="area-gestao">
+        <div class="area-head">
+          <h3 id="area-gestao">Gestão e Negócios</h3>
+          <p>Liderança, metodologias ágeis, empreendedorismo e desenvolvimento de pessoas.</p>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="gestao-negocios">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Seja um empreendedor com atitudes certeiras, SEBRAE-SP, 2023." aria-label="Ampliar a foto do certificado Seja um empreendedor com atitudes certeiras">
+                <img
+                  src="fotos/certificado-14.jpg"
+                  width="1754"
+                  height="1241"
+                  loading="lazy"
+                  alt="Certificado de Seja um empreendedor com atitudes certeiras, SEBRAE-SP, em nome de Robson Dos Santos Oliveira, concluído em 2023, com carga horária de 2 horas."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">SEBRAE-SP</p>
+              <h4>Seja um empreendedor com atitudes certeiras</h4>
+              <p class="caption">
+                Atitudes e práticas para empreender com consistência, cobrindo gestão
+                financeira, marketing e networking para construir e divulgar um negócio.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Gestão financeira</li>
+                <li>Marketing</li>
+                <li>Networking</li>
+                <li>Empreendedorismo</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>SEBRAE-SP</dd></div>
+                <div><dt>Ano</dt><dd>2023</dd></div>
+                <div><dt>Carga horária</dt><dd>2 horas</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="gestao-negocios">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="Gestão de Colaboradores, Academia da Moda C&amp;A, 2025." aria-label="Ampliar a foto do certificado Gestão de Colaboradores">
+                <img
+                  src="fotos/certificado-15.jpg"
+                  width="1754"
+                  height="1241"
+                  loading="lazy"
+                  alt="Certificado de Gestão de Colaboradores, Academia da Moda C&amp;A, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 20 minutos."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Academia da Moda C&amp;A</p>
+              <h4>Gestão de Colaboradores</h4>
+              <p class="caption">
+                Liderança de equipes na prática: comunicação, motivação, trabalho em equipe
+                e desenvolvimento de talentos no ambiente corporativo.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Liderança</li>
+                <li>Comunicação</li>
+                <li>Motivação</li>
+                <li>Trabalho em equipe</li>
+                <li>Desenvolvimento de talentos</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Academia da Moda C&amp;A</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>20 minutos</dd></div>
+                <div><dt>Código de verificação</dt><dd><code>9N9P-5QQE-Q0IF-16WM</code></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card" data-category="gestao-negocios">
+            <figure>
+              <button type="button" class="cert-photo" data-caption="NEA Núcleo de Excelência Ágil, Academia da Moda C&amp;A, 2025." aria-label="Ampliar a foto do certificado NEA Núcleo de Excelência Ágil">
+                <img
+                  src="fotos/certificado-16.jpg"
+                  width="1754"
+                  height="1241"
+                  loading="lazy"
+                  alt="Certificado de NEA Núcleo de Excelência Ágil, Academia da Moda C&amp;A, em nome de Robson Dos Santos Oliveira, concluído em 2025, com carga horária de 55 minutos e aproveitamento de 100%."
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M11 8v6M8 11h6"/></svg>
+                  Toque para ampliar o certificado
+                </span>
+              </button>
+            </figure>
+            <div class="card-body">
+              <p class="issuer">Academia da Moda C&amp;A</p>
+              <h4>NEA Núcleo de Excelência Ágil</h4>
+              <p class="caption">
+                Metodologias ágeis aplicadas à rotina de trabalho, com foco em melhoria
+                contínua, colaboração e entrega de valor.
+              </p>
+              <ul class="topics" aria-label="Temas estudados">
+                <li>Metodologias ágeis</li>
+                <li>Melhoria contínua</li>
+                <li>Entrega de valor</li>
+              </ul>
+              <dl class="meta">
+                <div><dt>Instituição</dt><dd>Academia da Moda C&amp;A</dd></div>
+                <div><dt>Ano</dt><dd>2025</dd></div>
+                <div><dt>Carga horária</dt><dd>55 minutos</dd></div>
+                <div><dt>Aproveitamento</dt><dd>100%</dd></div>
+                <div><dt>Código de verificação</dt><dd><code>SD7Z-2AG0-VIFR-QJUN</code></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state" id="empty-state">
+        <h3>Nenhum curso encontrado</h3>
+        <p>Nenhuma formação corresponde a essa busca ou filtro. Tente outro termo ou veja a lista completa.</p>
+        <button type="button" class="btn btn-primary" id="clear-filters">Ver todos os cursos</button>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <p>Robson Dos Santos Oliveira · São Paulo, SP · Cursos e capacitações atualizados conforme novas formações forem concluídas.</p>
+        <a class="btn btn-primary back-to-top" href="#topo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+          Voltar ao topo
+        </a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada do certificado" hidden>
+      <button type="button" class="close" id="close-lightbox" aria-label="Fechar ampliação">&times;</button>
+      <figure>
+        <img id="lightbox-img" src="fotos/certificado-17.jpg" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <script>
+      (function () {
+        /* Ampliação do certificado com foto */
+        var lightbox = document.getElementById("lightbox");
+        var lightboxImg = document.getElementById("lightbox-img");
+        var lightboxCaption = document.getElementById("lightbox-caption");
+        var closeBtn = document.getElementById("close-lightbox");
+        var lastOpenBtn = null;
+        function openLightbox(btn) {
+          var img = btn.querySelector("img");
+          lastOpenBtn = btn;
+          lightboxImg.src = img.getAttribute("src");
+          lightboxImg.alt = img.getAttribute("alt") || "";
+          lightboxCaption.textContent = btn.getAttribute("data-caption") || "";
+          var link = btn.getAttribute("data-link");
+          if (link) {
+            var a = document.createElement("a");
+            a.href = link;
+            a.target = "_blank";
+            a.rel = "noopener";
+            a.textContent = btn.getAttribute("data-link-label") || "Abrir o certificado oficial";
+            lightboxCaption.appendChild(document.createTextNode(" "));
+            lightboxCaption.appendChild(a);
+          }
+          lightbox.hidden = false;
+          lightbox.classList.add("open");
+          document.body.style.overflow = "hidden";
+          closeBtn.focus();
+        }
+        function closeLightbox() {
+          lightbox.classList.remove("open");
+          lightbox.hidden = true;
+          document.body.style.overflow = "";
+          if (lastOpenBtn) lastOpenBtn.focus();
+        }
+        Array.prototype.slice.call(document.querySelectorAll(".cert-photo")).forEach(function (btn) {
+          btn.addEventListener("click", function () { openLightbox(btn); });
+        });
+        closeBtn.addEventListener("click", closeLightbox);
+        lightbox.addEventListener("click", function (event) {
+          if (event.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+        });
+
+        /* Busca e filtro por área */
+        var searchInput = document.getElementById("search");
+        var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+        var cards = Array.prototype.slice.call(document.querySelectorAll(".card[data-category]"));
+        var areas = Array.prototype.slice.call(document.querySelectorAll(".area[data-area]"));
+        var resultsLine = document.getElementById("results-line");
+        var emptyState = document.getElementById("empty-state");
+        var clearBtn = document.getElementById("clear-filters");
+        var activeFilter = "todas";
+
+        function normalize(text) {
+          return text
+            .toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "");
+        }
+        cards.forEach(function (card) {
+          card.setAttribute("data-search", normalize(card.textContent));
+        });
+
+        function applyFilters() {
+          var query = normalize(searchInput.value.trim());
+          var visible = 0;
+          cards.forEach(function (card) {
+            var matchesArea = activeFilter === "todas" || card.getAttribute("data-category") === activeFilter;
+            var matchesQuery = !query || card.getAttribute("data-search").indexOf(query) !== -1;
+            var show = matchesArea && matchesQuery;
+            card.hidden = !show;
+            if (show) visible += 1;
+          });
+          areas.forEach(function (area) {
+            var anyVisible = area.querySelector(".card[data-category]:not([hidden])");
+            area.hidden = !anyVisible;
+          });
+          emptyState.classList.toggle("show", visible === 0);
+          if (visible === 0) {
+            resultsLine.textContent = "Nenhum curso encontrado para essa busca.";
+          } else if (visible === cards.length) {
+            resultsLine.textContent = "Mostrando os " + cards.length + " cursos e capacitações.";
+          } else if (visible === 1) {
+            resultsLine.textContent = "Mostrando 1 curso ou capacitação.";
+          } else {
+            resultsLine.textContent = "Mostrando " + visible + " cursos e capacitações.";
+          }
+        }
+
+        filterBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            activeFilter = btn.getAttribute("data-filter");
+            filterBtns.forEach(function (other) {
+              other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+            });
+            applyFilters();
+          });
+        });
+        searchInput.addEventListener("input", applyFilters);
+        clearBtn.addEventListener("click", function () {
+          searchInput.value = "";
+          activeFilter = "todas";
+          filterBtns.forEach(function (btn) {
+            btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === "todas" ? "true" : "false");
+          });
+          applyFilters();
+          searchInput.focus();
+        });
+      })();
+    </script>
+  </body>
+</html>
