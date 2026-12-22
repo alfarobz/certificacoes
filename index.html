@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="Cursos e capacitações de Robson Dos Santos Oliveira: segurança, inteligência artificial, dados, programação, infraestrutura, gestão e negócios, com foto e validação oficial dos certificados quando disponíveis." />
     <link rel="icon" href="data:," />
     <title>Cursos e Capacitações</title>
@@ -12,46 +12,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
-        color-scheme: light dark;
-        --bg: #eef1f6;
+        color-scheme: light;
+        --bg: #ffffff;
         --surface: #ffffff;
-        --surface-2: #f6f8fb;
-        --ink: #14213a;
-        --ink-2: #47546e;
-        --ink-3: #71809c;
-        --line: #d9e0ec;
-        --navy: #0d1b33;
-        --navy-2: #16294d;
-        --accent: #0b6fd6;
-        --accent-strong: #095aae;
-        --accent-soft: #e3effc;
-        --pink: #d81b60;
-        --chip-bg: #edf3fb;
-        --chip-ink: #24406b;
-        --shadow: 0 18px 44px rgba(13, 27, 51, 0.13);
-        --shadow-sm: 0 6px 20px rgba(13, 27, 51, 0.08);
+        --surface-2: #f4f4f4;
+        --ink: #1a1a1a;
+        --ink-2: #555555;
+        --ink-3: #767676;
+        --line: #d5d5d5;
+        --navy: #d9d9d9;
+        --navy-2: #d9d9d9;
+        --accent: #0d3fb8;
+        --accent-strong: #0a328f;
+        --accent-soft: #e8edfa;
+        --pink: #a8a8a8;
+        --chip-bg: #f0f0f0;
+        --chip-ink: #333333;
+        --shadow: 0 18px 44px rgba(0, 0, 0, 0.10);
+        --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.07);
         --radius: 18px;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0a1120;
-          --surface: #121e36;
-          --surface-2: #0f1930;
-          --ink: #eef2fa;
-          --ink-2: #b9c4da;
-          --ink-3: #8d9cb8;
-          --line: #26355a;
-          --navy: #0a1528;
-          --navy-2: #122242;
-          --accent: #4da3ec;
-          --accent-strong: #79baf2;
-          --accent-soft: #173158;
-          --pink: #f06292;
-          --chip-bg: #1a2c50;
-          --chip-ink: #c9dcf7;
-          --shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
-          --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.32);
-        }
       }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
@@ -80,8 +59,8 @@
 
       /* ---------- Cabeçalho ---------- */
       header.hero {
-        background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 72%, #1d3a6e 100%);
-        color: #f2f6fd;
+        background: var(--navy);
+        color: var(--ink);
         padding: 52px 0 0;
         position: relative;
         overflow: hidden;
@@ -91,7 +70,7 @@
         position: absolute;
         left: 0; right: 0; bottom: 0;
         height: 4px;
-        background: linear-gradient(90deg, #0b9fd8, #5b5bd6 55%, var(--pink));
+        background: #c9c9c9;
       }
       .hero .eyebrow {
         margin: 0 0 14px;
@@ -99,7 +78,7 @@
         font-weight: 700;
         letter-spacing: 0.14em;
         text-transform: uppercase;
-        color: #9fc6f2;
+        color: var(--ink-3);
       }
       .hero h1 {
         margin: 0;
@@ -112,7 +91,7 @@
       .hero .bio {
         margin: 18px 0 0;
         max-width: 46rem;
-        color: #b9cbe6;
+        color: var(--ink-2);
         font-size: 1rem;
         font-weight: 400;
       }
@@ -122,7 +101,7 @@
         gap: 12px 40px;
         margin: 30px 0 0;
         padding: 22px 0 0;
-        border-top: 1px solid rgba(159, 198, 242, 0.28);
+        border-top: 1px solid #c4c4c4;
         list-style: none;
       }
       .hero-stats li { display: flex; flex-direction: column; }
@@ -131,9 +110,9 @@
         font-size: 1.7rem;
         font-weight: 800;
         line-height: 1.1;
-        color: #ffffff;
+        color: var(--ink);
       }
-      .hero-stats .label { font-size: 0.86rem; color: #9fc6f2; font-weight: 600; }
+      .hero-stats .label { font-size: 0.86rem; color: var(--ink-2); font-weight: 600; }
       .hero-actions {
         display: flex;
         flex-wrap: wrap;
@@ -156,15 +135,12 @@
         transition: background-color 0.15s ease, border-color 0.15s ease;
       }
       .btn svg { width: 18px; height: 18px; flex: none; }
-      .btn-light { background: #ffffff; color: #0d1b33; }
-      .btn-light:hover { background: #dbe9fb; }
-      .btn-ghost { background: transparent; color: #eaf2fd; border-color: rgba(190, 214, 245, 0.55); }
-      .btn-ghost:hover { border-color: #ffffff; background: rgba(255, 255, 255, 0.08); }
+      .btn-light { background: #1a1a1a; color: #ffffff; }
+      .btn-light:hover { background: #333333; }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: #b5b5b5; }
+      .btn-ghost:hover { border-color: #8a8a8a; background: rgba(255, 255, 255, 0.45); }
       .btn-primary { background: var(--accent); color: #ffffff; }
       .btn-primary:hover { background: var(--accent-strong); }
-      @media (prefers-color-scheme: dark) {
-        .btn-primary { color: #081226; }
-      }
 
       /* ---------- Conteúdo ---------- */
       main { padding: 44px 0 8px; }
@@ -253,10 +229,6 @@
         color: #ffffff;
       }
       .filter-btn[aria-pressed="true"] .count { background: rgba(255, 255, 255, 0.22); color: #ffffff; }
-      @media (prefers-color-scheme: dark) {
-        .filter-btn[aria-pressed="true"] { color: #081226; }
-        .filter-btn[aria-pressed="true"] .count { background: rgba(8, 18, 38, 0.18); color: #081226; }
-      }
       .results-line { margin: 14px 2px 0; font-size: 0.88rem; color: var(--ink-3); font-weight: 600; }
 
       /* Seções por área */
@@ -285,7 +257,7 @@
         content: "";
         width: 26px; height: 4px;
         border-radius: 2px;
-        background: linear-gradient(90deg, #0b9fd8, var(--pink));
+        background: #c9c9c9;
         flex: none;
       }
       .area-head p { margin: 0; color: var(--ink-2); font-size: 0.93rem; }
@@ -330,7 +302,7 @@
         display: block;
         aspect-ratio: 4 / 3;
         object-fit: contain;
-        background: #f6f8fb;
+        background: #f4f4f4;
       }
       .cert-photo .zoom-hint {
         display: flex;
@@ -357,10 +329,10 @@
         flex-direction: column;
         justify-content: flex-end;
         padding: 20px 24px;
-        color: #f2f6fd;
+        color: var(--ink);
         background:
-          radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.16) 0 90px, transparent 91px),
-          linear-gradient(135deg, var(--slot-a, #16294d), var(--slot-b, #1d3a6e));
+          radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.55) 0 90px, transparent 91px),
+          linear-gradient(135deg, var(--slot-a, #e2e2e2), var(--slot-b, #d9d9d9));
       }
       .cert-slot::after {
         content: attr(data-initials);
@@ -372,7 +344,7 @@
         font-size: 5.2rem;
         font-weight: 800;
         letter-spacing: -0.03em;
-        color: rgba(255, 255, 255, 0.14);
+        color: rgba(26, 26, 26, 0.10);
         line-height: 1;
         pointer-events: none;
       }
@@ -386,7 +358,7 @@
         font-weight: 700;
         letter-spacing: 0.08em;
         text-transform: uppercase;
-        color: rgba(226, 238, 252, 0.85);
+        color: var(--ink-2);
       }
       .cert-slot .slot-note svg { width: 15px; height: 15px; flex: none; }
       .cert-slot .slot-inst {
@@ -406,16 +378,16 @@
         margin: 6px 0 0;
         font-size: 0.88rem;
         font-weight: 600;
-        color: rgba(210, 228, 250, 0.92);
+        color: var(--ink-2);
       }
-      .slot-fortinet { --slot-a: #3d1420; --slot-b: #7a1f2b; }
-      .slot-udemy { --slot-a: #241243; --slot-b: #4b2a85; }
-      .slot-bradesco { --slot-a: #33101f; --slot-b: #8c1d40; }
-      .slot-alura { --slot-a: #0a2a4d; --slot-b: #0f5aa8; }
-      .slot-fam { --slot-a: #123528; --slot-b: #1e6b4a; }
-      .slot-starbyte { --slot-a: #2e2108; --slot-b: #7a5410; }
-      .slot-sebrae { --slot-a: #0b2e57; --slot-b: #1463b8; }
-      .slot-ca { --slot-a: #2b1230; --slot-b: #6d2a7a; }
+      .slot-fortinet { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-udemy { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-bradesco { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-alura { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-fam { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-starbyte { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-sebrae { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
+      .slot-ca { --slot-a: #e2e2e2; --slot-b: #d9d9d9; }
 
       .card-body {
         padding: 24px 26px 26px;
@@ -438,7 +410,7 @@
         content: "";
         width: 22px; height: 3px;
         border-radius: 2px;
-        background: linear-gradient(90deg, #0b9fd8, var(--pink));
+        background: #c9c9c9;
       }
       .card h4 {
         margin: 0;
